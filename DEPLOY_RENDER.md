@@ -94,8 +94,8 @@ npm run build
 ## Step 4: Connect the two (important)
 
 1. In Render -> your service -> **Environment**, edit `FRONTEND_URL`
-   (and `/etc/secrets` placeholder if present) to the exact Cloudflare URL,
-   for example `https://trex-ai.pages.dev` (no trailing slash).
+   to the exact Cloudflare URL, for example `https://trex-ai.pages.dev`
+   (no trailing slash).
 2. Choose **Save, rebuild, and deploy**.
 3. Wait for the redeploy to finish.
 
