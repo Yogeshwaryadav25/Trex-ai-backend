@@ -63,7 +63,7 @@ export const fileTools = ({ projectId, userId }) => {
 
         if(file && file.type!="file"){
            console.log("get file blocked , id is folder") 
-           return json.stringify({
+           return JSON.stringify({
             success:false,
             error:"The provide Id belongs to a folder, not a file",
             instruction:"Do not call get_file for folders.Use the folder ID as parentId."    
